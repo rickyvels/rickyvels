@@ -12,7 +12,7 @@
 
 ### 👋 Sobre mí
 
-Soy **CEO & Fundador** de una startup tech, y trabajo activamente construyendo producto dentro del equipo de **WordPress**. Me apasiona el ecosistema web, organizar conferencias, dar charlas y construir herramientas que le devuelvan valor a la comunidad open source.
+Soy **CEO & Fundador** de una startup tech, y trabajo activamente construyendo producto dentro del equipo . Me apasiona el ecosistema web, organizar conferencias, dar charlas y construir herramientas que le devuelvan valor a la comunidad open source.
 
 - 🚀 Actualmente construyendo **[xelkox]**
 - 🌱 Enfocado en tecnologías web modernas y código abierto
